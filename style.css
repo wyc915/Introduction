@@ -319,7 +319,7 @@ body.has-cursor .cursor-glow { opacity: 1; }
 .split.is-in .ch, .is-in .split .ch { opacity: 1; transform: none; }
 
 /* ========== 區塊共用 ========== */
-.section { padding: 112px 0; position: relative; }
+.section { padding: 112px 0; position: relative; overflow-x: clip; } /* 裁掉滑入動畫起始位置超出畫面的部分，避免手機可左右滑動 */
 .section--alt { background: var(--gray-50); }
 .section__head { margin-bottom: 56px; }
 .section__index { display: block; font-size: .8rem; letter-spacing: .2em; color: var(--gray-300); font-weight: 600; margin-bottom: 8px; }
