@@ -11,7 +11,6 @@ window.I18N_EN = {
   "nav.contact": "Contact",
 
   "hero.focus": "Focused on",
-  "hero.printFocus": "software development · deployment & ops · firmware",
   "hero.lead": "Skilled in software development and deployment & operations,<br>now moving toward firmware engineering.",
   "hero.cta1": "View experience",
   "hero.cta2": "Get in touch",
